@@ -6,6 +6,8 @@
 
 [process](#process)
 
+[Dashboard](#dashboard)
+
 [Dataset Used](#dataset-used)
 
 [Final Conclusion](#final-conclusion)
@@ -85,7 +87,7 @@ The dashboard revealed the following insights:
     -	Hypertension recorded the lowest value.
     -	The visualization helps compare the distribution of different health conditions across age groups.
 ## Dashboard
-<img width="967" height="1071" alt="health_performance_dashboard_collage" src="https://github.com/user-attachments/assets/dc07efec-d67a-48ea-8f19-c23acdbfdef4" />
+<img width="969" height="1069" alt="health_performance_dashboard_collage_latest" src="https://github.com/user-attachments/assets/a326f6a8-487c-405d-a39e-7f01e6291145" />
 
 
 ## Dataset Used
